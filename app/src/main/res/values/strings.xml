@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Voice Recording</string>
+    
+    <!-- Recording -->
+    <string name="recording">Recording…</string>
+    <string name="paused_phone_call">Paused - Phone call</string>
+    <string name="paused_audio_focus">Paused - Audio focus lost</string>
+    <string name="stopped">Stopped</string>
+    <string name="record">Record</string>
+    <string name="stop">Stop</string>
+    <string name="resume">Resume</string>
+    
+    <!-- Errors -->
+    <string name="error_low_storage">Recording stopped - Low storage</string>
+    <string name="error_no_audio">No audio detected - Check microphone</string>
+    <string name="error_microphone_permission">Microphone permission required</string>
+    <string name="error_transcription_failed">Transcription failed - Check API credentials</string>
+    <string name="error_summary_timeout">Summary generation timed out - Check connection</string>
+    <string name="error_rate_limit">Rate limit exceeded - Try again later</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_name">Recording</string>
+    <string name="notification_channel_description">Voice recording notifications</string>
+    <string name="notification_recording">Recording in progress</string>
+    <string name="microphone_source_changed">Microphone source changed</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Meetings</string>
+    <string name="new_recording">New Recording</string>
+    <string name="no_meetings">No meetings yet</string>
+    
+    <!-- Summary -->
+    <string name="generating_summary">Generating summary…</string>
+    <string name="retry">Retry</string>
+    <string name="title">Title</string>
+    <string name="summary">Summary</string>
+    <string name="action_items">Action Items</string>
+    <string name="key_points">Key Points</string>
+</resources>
